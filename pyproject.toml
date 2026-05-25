@@ -1,0 +1,19 @@
+[project]
+name = "simple-github-releases"
+version = "0.1.0"
+description = "Get all releases URL from a github repo."
+authors = [
+    {name = "GGN_2015",email = "neko@jlulug.org"}
+]
+license = "MIT"
+readme = "README.md"
+requires-python = ">=3.10"
+dependencies = [
+    "requests",
+    "live_chrono"
+]
+
+
+[build-system]
+requires = ["poetry-core>=2.0.0,<3.0.0"]
+build-backend = "poetry.core.masonry.api"
